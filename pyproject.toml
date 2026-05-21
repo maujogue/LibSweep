@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pkg-cleaner"
+version = "0.1.0"
+description = "Interactive cleanup CLI for global package managers and custom binaries"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "questionary>=2.0.0",
+  "rich>=13.0.0",
+]
+
+[project.scripts]
+pkg-cleaner = "pkg_cleaner.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["pkg_cleaner"]
